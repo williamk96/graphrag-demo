@@ -1,0 +1,32 @@
+[project]
+name = "graphrag-demo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "alembic>=1.16.0",
+    "dramatiq>=1.18.0",
+    "fastapi>=0.115.0",
+    "httpx>=0.28.1",
+    "neo4j>=5.23.0",
+    "numpy>=2.0.1",
+    "pandas>=2.2.2",
+    "pgvector>=0.3.6",
+    "psycopg[binary]>=3.2.9",
+    "pypdf>=6.9.2",
+    "pydantic>=2.8.2",
+    "pydantic-settings>=2.10.1",
+    "python-dotenv>=1.0.1",
+    "python-multipart>=0.0.20",
+    "redis>=6.4.0",
+    "requests>=2.33.1",
+    "sqlalchemy>=2.0.43",
+    "tqdm>=4.66.4",
+    "uvicorn[standard]>=0.35.0",
+]
+
+[dependency-groups]
+dev = [
+    "beautifulsoup4>=4.14.3",
+]
